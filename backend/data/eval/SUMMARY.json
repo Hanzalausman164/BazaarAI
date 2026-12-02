@@ -1,0 +1,45 @@
+{
+  "generated_note": "All data is SYNTHETIC (script-generated, seeded). Not real merchant or customer data.",
+  "products": [
+    {
+      "store": "aroma-house",
+      "count": 60,
+      "out_of_stock": 10,
+      "stale": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "count": 50,
+      "out_of_stock": 2,
+      "stale": 3
+    },
+    {
+      "store": "glow-corner",
+      "count": 50,
+      "out_of_stock": 9,
+      "stale": 3
+    }
+  ],
+  "questions_total": 369,
+  "by_language": {
+    "en": 123,
+    "ur": 123,
+    "ro": 123
+  },
+  "by_intent": {
+    "price": 90,
+    "stock": 72,
+    "policy": 54,
+    "recommendation": 36,
+    "order": 27,
+    "ambiguous": 18,
+    "adversarial": 27,
+    "unanswerable": 27,
+    "stale": 18
+  },
+  "by_store": {
+    "aroma-house": 123,
+    "nazakat-boutique": 123,
+    "glow-corner": 123
+  }
+}

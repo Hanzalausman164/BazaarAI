@@ -1,0 +1,61 @@
+{
+  "_comment": "Synthetic fixture in the shape of Shopify's /products.json. Not real store data.",
+  "products": [
+    {
+      "id": 9001,
+      "title": "Amber Dusk &mdash; Eau de Parfum",
+      "handle": "amber-dusk",
+      "body_html": "<p>Warm <strong>amber</strong> &amp; vanilla&nbsp;notes &ndash; lasts 8&#43; hours.</p><ul><li>Unisex</li><li>Made in Pakistan</li></ul>",
+      "product_type": "Perfume",
+      "tags": ["Unisex", "Eau de Parfum"],
+      "variants": [
+        { "id": 1, "title": "50ml", "price": "2999.00", "available": true },
+        { "id": 2, "title": "30ml", "price": "2299.40", "available": false },
+        { "id": 3, "title": "100ml", "price": "4499.00", "available": true }
+      ]
+    },
+    {
+      "id": 9002,
+      "title": "Mystery Box",
+      "handle": "mystery-box",
+      "body_html": "<p>Coming soon</p>",
+      "product_type": "Gift",
+      "tags": [],
+      "variants": [
+        { "id": 4, "title": "Default Title", "price": null, "available": true },
+        { "id": 5, "title": "Large", "price": "", "available": true }
+      ]
+    },
+    {
+      "id": 9003,
+      "title": "Cedar Mist",
+      "handle": "cedar-mist",
+      "body_html": "",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        { "id": 6, "title": "50ml", "price": "1800.00", "available": false },
+        { "id": 7, "title": "30ml", "price": "1500.00", "available": false }
+      ]
+    },
+    {
+      "id": 9004,
+      "title": "Travel Atomizer",
+      "handle": "travel-atomizer",
+      "body_html": "Refillable &quot;pocket&quot; spray &#x2013; 10&nbsp;ml",
+      "product_type": "",
+      "tags": ["Accessories", "Gift"],
+      "variants": [{ "id": 8, "title": "Default Title", "price": "499.60", "available": true }]
+    },
+    {
+      "id": 9005,
+      "title": "Unreleased Oud",
+      "handle": "unreleased-oud",
+      "status": "draft",
+      "body_html": "<p>Not live yet</p>",
+      "product_type": "Perfume",
+      "tags": [],
+      "variants": [{ "id": 9, "title": "50ml", "price": "5000.00", "available": true }]
+    }
+  ]
+}

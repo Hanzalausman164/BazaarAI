@@ -1,0 +1,63 @@
+[
+  {
+    "id": 501,
+    "name": "Saffron Nights &#8211; Eau de Parfum",
+    "slug": "saffron-nights",
+    "permalink": "https://example-woo.pk/product/saffron-nights/",
+    "type": "variable",
+    "description": "<p>Warm <em>saffron</em> &amp; amber.</p>",
+    "short_description": "<p>Short text</p>",
+    "prices": { "price": "2499", "regular_price": "2499", "sale_price": "2499", "currency_code": "PKR", "currency_minor_unit": 0,
+      "price_range": { "min_amount": "2499", "max_amount": "3999" } },
+    "is_in_stock": true, "is_purchasable": true,
+    "categories": [{ "id": 15, "name": "Perfumes", "slug": "perfumes" }],
+    "tags": [{ "id": 3, "name": "Unisex" }],
+    "attributes": [{ "id": 1, "name": "Size", "has_variations": true, "terms": [{ "id": 7, "name": "30ml" }, { "id": 8, "name": "50ml" }] }],
+    "variations": [{ "id": 601, "attributes": [{ "name": "Size", "value": "30ml" }] }, { "id": 602, "attributes": [{ "name": "Size", "value": "50ml" }] }]
+  },
+  {
+    "id": 502,
+    "name": "Gift Wrap Box",
+    "slug": "gift-wrap-box",
+    "permalink": "https://example-woo.pk/product/gift-wrap-box/",
+    "type": "simple",
+    "description": "",
+    "short_description": "<p>Hand&nbsp;made box</p>",
+    "prices": { "price": "34950", "regular_price": "39900", "sale_price": "34950", "currency_code": "PKR", "currency_minor_unit": 2, "price_range": null },
+    "is_in_stock": true,
+    "categories": [{ "id": 1, "name": "Uncategorized" }],
+    "tags": [{ "id": 4, "name": "Gifts" }],
+    "attributes": [],
+    "variations": []
+  },
+  {
+    "id": 503,
+    "name": "Rose Attar",
+    "slug": "rose-attar",
+    "permalink": "https://example-woo.pk/product/rose-attar/",
+    "type": "simple",
+    "description": "<p>Pure rose oil</p>",
+    "prices": { "price": "1200", "regular_price": "1200", "sale_price": "1200", "currency_code": "PKR", "currency_minor_unit": 0, "price_range": null },
+    "is_in_stock": false,
+    "categories": [{ "id": 16, "name": "Attar" }],
+    "tags": [], "attributes": [], "variations": []
+  },
+  {
+    "id": 504,
+    "name": "Coming Soon Oud",
+    "slug": "coming-soon-oud",
+    "type": "simple",
+    "prices": { "price": "", "regular_price": "", "sale_price": "", "currency_code": "PKR", "currency_minor_unit": 0, "price_range": null },
+    "is_in_stock": true,
+    "categories": [{ "id": 15, "name": "Perfumes" }]
+  },
+  {
+    "id": 505,
+    "name": "Imported Musk",
+    "slug": "imported-musk",
+    "type": "simple",
+    "prices": { "price": "2500", "regular_price": "2500", "sale_price": "2500", "currency_code": "USD", "currency_minor_unit": 2, "price_range": null },
+    "is_in_stock": true,
+    "categories": [{ "id": 15, "name": "Perfumes" }]
+  }
+]

@@ -1,0 +1,818 @@
+{
+  "id": "nazakat-boutique",
+  "name": "Nazakat Boutique (synthetic demo store)",
+  "vertical": "clothing",
+  "products": [
+    {
+      "store": "nazakat-boutique",
+      "name": "Navy Blue Shalwar Kameez",
+      "aliases": [
+        "نیلا شلوار قمیض",
+        "neela shalwar kameez"
+      ],
+      "category": "Shalwar Kameez",
+      "price": 4600,
+      "description": "Navy Blue shalwar kameez in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Dupatta",
+      "aliases": [
+        "مرون دوپٹہ",
+        "maroon dupatta"
+      ],
+      "category": "Dupatta",
+      "price": 3000,
+      "description": "Maroon dupatta in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Navy Blue Lawn Suit",
+      "aliases": [
+        "نیلا لان سوٹ",
+        "neela lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 7500,
+      "description": "Navy Blue lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Grey Khussa",
+      "aliases": [
+        "سرمئی کھسہ",
+        "surmai khussa"
+      ],
+      "category": "Khussa",
+      "price": 3100,
+      "description": "Grey khussa in a comfortable seasonal fabric.",
+      "variants": "36 to 42",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Abaya",
+      "aliases": [
+        "مرون عبایا",
+        "maroon abaya"
+      ],
+      "category": "Abaya",
+      "price": 5600,
+      "description": "Maroon abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Kurta",
+      "aliases": [
+        "مرون کرتا",
+        "maroon kurta"
+      ],
+      "category": "Kurta",
+      "price": 5000,
+      "description": "Maroon kurta in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Shalwar Kameez",
+      "aliases": [
+        "مرون شلوار قمیض",
+        "maroon shalwar kameez"
+      ],
+      "category": "Shalwar Kameez",
+      "price": 5600,
+      "description": "Maroon shalwar kameez in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Grey Shawl",
+      "aliases": [
+        "سرمئی شال",
+        "surmai shawl"
+      ],
+      "category": "Shawl",
+      "price": 7900,
+      "description": "Grey shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Shawl",
+      "aliases": [
+        "گلابی شال",
+        "gulabi shawl"
+      ],
+      "category": "Shawl",
+      "price": 7100,
+      "description": "Pink shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Teal Shalwar Kameez",
+      "aliases": [
+        "ٹیل شلوار قمیض",
+        "teal shalwar kameez"
+      ],
+      "category": "Shalwar Kameez",
+      "price": 6900,
+      "description": "Teal shalwar kameez in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Mustard Lawn Suit",
+      "aliases": [
+        "پیلا لان سوٹ",
+        "peela lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 8000,
+      "description": "Mustard lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Emerald Green Abaya",
+      "aliases": [
+        "ہرا عبایا",
+        "hara abaya"
+      ],
+      "category": "Abaya",
+      "price": 4000,
+      "description": "Emerald Green abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Emerald Green Dupatta",
+      "aliases": [
+        "ہرا دوپٹہ",
+        "hara dupatta"
+      ],
+      "category": "Dupatta",
+      "price": 2500,
+      "description": "Emerald Green dupatta in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Khussa",
+      "aliases": [
+        "مرون کھسہ",
+        "maroon khussa"
+      ],
+      "category": "Khussa",
+      "price": 2800,
+      "description": "Maroon khussa in a comfortable seasonal fabric.",
+      "variants": "36 to 42",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Lawn Suit",
+      "aliases": [
+        "گلابی لان سوٹ",
+        "gulabi lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 6000,
+      "description": "Pink lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "White Dupatta",
+      "aliases": [
+        "سفید دوپٹہ",
+        "safaid dupatta"
+      ],
+      "category": "Dupatta",
+      "price": 3700,
+      "description": "White dupatta in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Black Shawl",
+      "aliases": [
+        "کالا شال",
+        "kala shawl"
+      ],
+      "category": "Shawl",
+      "price": 3500,
+      "description": "Black shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Beige Shawl",
+      "aliases": [
+        "بیج شال",
+        "beige shawl"
+      ],
+      "category": "Shawl",
+      "price": 6400,
+      "description": "Beige shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 49
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Hoodie",
+      "aliases": [
+        "گلابی ہوڈی",
+        "gulabi hoodie"
+      ],
+      "category": "Hoodie",
+      "price": 5400,
+      "description": "Pink hoodie in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Emerald Green Kurta",
+      "aliases": [
+        "ہرا کرتا",
+        "hara kurta"
+      ],
+      "category": "Kurta",
+      "price": 4300,
+      "description": "Emerald Green kurta in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Mustard Shawl",
+      "aliases": [
+        "پیلا شال",
+        "peela shawl"
+      ],
+      "category": "Shawl",
+      "price": 4500,
+      "description": "Mustard shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Teal Hoodie",
+      "aliases": [
+        "ٹیل ہوڈی",
+        "teal hoodie"
+      ],
+      "category": "Hoodie",
+      "price": 4500,
+      "description": "Teal hoodie in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Khussa",
+      "aliases": [
+        "گلابی کھسہ",
+        "gulabi khussa"
+      ],
+      "category": "Khussa",
+      "price": 2800,
+      "description": "Pink khussa in a comfortable seasonal fabric.",
+      "variants": "36 to 42",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Grey Hoodie",
+      "aliases": [
+        "سرمئی ہوڈی",
+        "surmai hoodie"
+      ],
+      "category": "Hoodie",
+      "price": 3700,
+      "description": "Grey hoodie in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "White Shawl",
+      "aliases": [
+        "سفید شال",
+        "safaid shawl"
+      ],
+      "category": "Shawl",
+      "price": 7500,
+      "description": "White shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Navy Blue Kurta",
+      "aliases": [
+        "نیلا کرتا",
+        "neela kurta"
+      ],
+      "category": "Kurta",
+      "price": 2800,
+      "description": "Navy Blue kurta in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 54
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Emerald Green Lawn Suit",
+      "aliases": [
+        "ہرا لان سوٹ",
+        "hara lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 4000,
+      "description": "Emerald Green lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Shalwar Kameez",
+      "aliases": [
+        "گلابی شلوار قمیض",
+        "gulabi shalwar kameez"
+      ],
+      "category": "Shalwar Kameez",
+      "price": 3600,
+      "description": "Pink shalwar kameez in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Black Kurta",
+      "aliases": [
+        "کالا کرتا",
+        "kala kurta"
+      ],
+      "category": "Kurta",
+      "price": 4600,
+      "description": "Black kurta in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Black Abaya",
+      "aliases": [
+        "کالا عبایا",
+        "kala abaya"
+      ],
+      "category": "Abaya",
+      "price": 7700,
+      "description": "Black abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Grey Dupatta",
+      "aliases": [
+        "سرمئی دوپٹہ",
+        "surmai dupatta"
+      ],
+      "category": "Dupatta",
+      "price": 3100,
+      "description": "Grey dupatta in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Mustard Shalwar Kameez",
+      "aliases": [
+        "پیلا شلوار قمیض",
+        "peela shalwar kameez"
+      ],
+      "category": "Shalwar Kameez",
+      "price": 9000,
+      "description": "Mustard shalwar kameez in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Mustard Khussa",
+      "aliases": [
+        "پیلا کھسہ",
+        "peela khussa"
+      ],
+      "category": "Khussa",
+      "price": 4400,
+      "description": "Mustard khussa in a comfortable seasonal fabric.",
+      "variants": "36 to 42",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Navy Blue Khussa",
+      "aliases": [
+        "نیلا کھسہ",
+        "neela khussa"
+      ],
+      "category": "Khussa",
+      "price": 4400,
+      "description": "Navy Blue khussa in a comfortable seasonal fabric.",
+      "variants": "36 to 42",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Grey Abaya",
+      "aliases": [
+        "سرمئی عبایا",
+        "surmai abaya"
+      ],
+      "category": "Abaya",
+      "price": 5200,
+      "description": "Grey abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Kurta",
+      "aliases": [
+        "گلابی کرتا",
+        "gulabi kurta"
+      ],
+      "category": "Kurta",
+      "price": 3700,
+      "description": "Pink kurta in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Shawl",
+      "aliases": [
+        "مرون شال",
+        "maroon shawl"
+      ],
+      "category": "Shawl",
+      "price": 3700,
+      "description": "Maroon shawl in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Beige Kurta",
+      "aliases": [
+        "بیج کرتا",
+        "beige kurta"
+      ],
+      "category": "Kurta",
+      "price": 3200,
+      "description": "Beige kurta in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Teal Abaya",
+      "aliases": [
+        "ٹیل عبایا",
+        "teal abaya"
+      ],
+      "category": "Abaya",
+      "price": 7800,
+      "description": "Teal abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Grey Lawn Suit",
+      "aliases": [
+        "سرمئی لان سوٹ",
+        "surmai lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 8800,
+      "description": "Grey lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 35
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Beige Abaya",
+      "aliases": [
+        "بیج عبایا",
+        "beige abaya"
+      ],
+      "category": "Abaya",
+      "price": 7900,
+      "description": "Beige abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Beige Hoodie",
+      "aliases": [
+        "بیج ہوڈی",
+        "beige hoodie"
+      ],
+      "category": "Hoodie",
+      "price": 4100,
+      "description": "Beige hoodie in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Maroon Hoodie",
+      "aliases": [
+        "مرون ہوڈی",
+        "maroon hoodie"
+      ],
+      "category": "Hoodie",
+      "price": 5400,
+      "description": "Maroon hoodie in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Teal Lawn Suit",
+      "aliases": [
+        "ٹیل لان سوٹ",
+        "teal lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 7100,
+      "description": "Teal lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Navy Blue Hoodie",
+      "aliases": [
+        "نیلا ہوڈی",
+        "neela hoodie"
+      ],
+      "category": "Hoodie",
+      "price": 3100,
+      "description": "Navy Blue hoodie in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Navy Blue Abaya",
+      "aliases": [
+        "نیلا عبایا",
+        "neela abaya"
+      ],
+      "category": "Abaya",
+      "price": 6800,
+      "description": "Navy Blue abaya in a comfortable seasonal fabric.",
+      "variants": "52, 54, 56, 58",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Teal Dupatta",
+      "aliases": [
+        "ٹیل دوپٹہ",
+        "teal dupatta"
+      ],
+      "category": "Dupatta",
+      "price": 1300,
+      "description": "Teal dupatta in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Pink Dupatta",
+      "aliases": [
+        "گلابی دوپٹہ",
+        "gulabi dupatta"
+      ],
+      "category": "Dupatta",
+      "price": 1600,
+      "description": "Pink dupatta in a comfortable seasonal fabric.",
+      "variants": "Free size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "White Lawn Suit",
+      "aliases": [
+        "سفید لان سوٹ",
+        "safaid lawn suit"
+      ],
+      "category": "Lawn Suit",
+      "price": 3700,
+      "description": "White lawn suit in a comfortable seasonal fabric.",
+      "variants": "Unstitched 3-piece",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "nazakat-boutique",
+      "name": "Beige Shalwar Kameez",
+      "aliases": [
+        "بیج شلوار قمیض",
+        "beige shalwar kameez"
+      ],
+      "category": "Shalwar Kameez",
+      "price": 8900,
+      "description": "Beige shalwar kameez in a comfortable seasonal fabric.",
+      "variants": "S, M, L, XL",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    }
+  ],
+  "policies": [
+    {
+      "topic": "delivery_charges",
+      "key_facts": [
+        "300"
+      ],
+      "en": "Delivery charges are Rs 300 nationwide. Orders above Rs 7,000 get free delivery.",
+      "ur": "ڈیلیوری چارجز پورے ملک میں 300 روپے ہیں۔ 7,000 روپے سے زیادہ کے آرڈر پر ڈیلیوری مفت ہے۔",
+      "ro": "Delivery charges poore mulk mein Rs 300 hain. Rs 7,000 se zyada ke order par delivery free hai."
+    },
+    {
+      "topic": "cod",
+      "key_facts": [
+        "cash on delivery",
+        "cod",
+        "کیش آن ڈیلیوری"
+      ],
+      "en": "Cash on delivery (COD) is available in all major cities. You pay the rider when the parcel arrives.",
+      "ur": "تمام بڑے شہروں میں کیش آن ڈیلیوری (COD) دستیاب ہے۔ پارسل ملنے پر رائیڈر کو ادائیگی کریں۔",
+      "ro": "Cash on delivery (COD) tamam bare shehron mein available hai. Parcel milne par rider ko payment karein."
+    },
+    {
+      "topic": "returns",
+      "key_facts": [
+        "7"
+      ],
+      "en": "Returns are accepted within 7 days if the item is unused and in its original packaging.",
+      "ur": "استعمال شدہ نہ ہونے اور اصل پیکنگ میں ہونے کی صورت میں 7 دن کے اندر واپسی قبول کی جاتی ہے۔",
+      "ro": "Item unused ho aur original packing mein ho to 7 din ke andar return accept hota hai."
+    },
+    {
+      "topic": "delivery_time",
+      "key_facts": [
+        "4-6"
+      ],
+      "en": "Delivery takes 4-6 working days after the order is confirmed.",
+      "ur": "آرڈر کنفرم ہونے کے بعد ڈیلیوری میں 4-6 ورکنگ ڈیز لگتے ہیں۔",
+      "ro": "Order confirm hone ke baad delivery mein 4-6 working days lagte hain."
+    },
+    {
+      "topic": "exchange",
+      "key_facts": [
+        "exchange",
+        "تبدیل",
+        "48"
+      ],
+      "en": "Exchange is available for wrong or damaged items; please contact the store within 48 hours of delivery.",
+      "ur": "غلط یا خراب آئٹم کی تبدیلی ممکن ہے؛ براہ کرم ڈیلیوری کے 48 گھنٹوں کے اندر اسٹور سے رابطہ کریں۔",
+      "ro": "Galat ya kharab item ka exchange mumkin hai; barah-e-karam delivery ke 48 ghanton ke andar store se rabta karein."
+    },
+    {
+      "topic": "hours",
+      "key_facts": [
+        "10"
+      ],
+      "en": "Support is available from 10am to 8pm, Monday to Saturday.",
+      "ur": "سپورٹ پیر سے ہفتہ صبح 10 بجے سے رات 8 بجے تک دستیاب ہے۔",
+      "ro": "Support Monday se Saturday subah 10 baje se raat 8 baje tak available hai."
+    }
+  ],
+  "data_origin": "synthetic"
+}

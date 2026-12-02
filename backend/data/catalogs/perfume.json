@@ -1,0 +1,968 @@
+{
+  "id": "aroma-house",
+  "name": "Aroma House (synthetic demo store)",
+  "vertical": "perfume",
+  "products": [
+    {
+      "store": "aroma-house",
+      "name": "Golden Amber",
+      "aliases": [
+        "سنہری عنبر",
+        "sunehri anbar"
+      ],
+      "category": "Oriental",
+      "price": 14950,
+      "description": "Oriental fragrance with notes of amber, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Velvet Amber",
+      "aliases": [
+        "مخملی عنبر",
+        "makhmali anbar"
+      ],
+      "category": "Oriental",
+      "price": 11100,
+      "description": "Oriental fragrance with notes of amber, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Golden Rose",
+      "aliases": [
+        "سنہری گلاب",
+        "sunehri gulab"
+      ],
+      "category": "Floral",
+      "price": 7000,
+      "description": "Floral fragrance with notes of rose, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Oud",
+      "aliases": [
+        "رات عود",
+        "raat oud"
+      ],
+      "category": "Oriental",
+      "price": 9050,
+      "description": "Oriental fragrance with notes of oud, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Golden Lavender",
+      "aliases": [
+        "سنہری لیوینڈر",
+        "sunehri lavender"
+      ],
+      "category": "Floral",
+      "price": 7400,
+      "description": "Floral fragrance with notes of lavender, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Musk",
+      "aliases": [
+        "شاہی مشک",
+        "shahi mushk"
+      ],
+      "category": "Woody",
+      "price": 4700,
+      "description": "Woody fragrance with notes of musk, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Golden Saffron",
+      "aliases": [
+        "سنہری زعفران",
+        "sunehri zafran"
+      ],
+      "category": "Oriental",
+      "price": 9450,
+      "description": "Oriental fragrance with notes of saffron, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Velvet Citrus",
+      "aliases": [
+        "مخملی لیموں",
+        "makhmali limon"
+      ],
+      "category": "Fresh",
+      "price": 9550,
+      "description": "Fresh fragrance with notes of citrus, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Lavender",
+      "aliases": [
+        "سرخ لیوینڈر",
+        "surkh lavender"
+      ],
+      "category": "Floral",
+      "price": 7900,
+      "description": "Floral fragrance with notes of lavender, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "aroma-house",
+      "name": "Noble Jasmine",
+      "aliases": [
+        "عالی چنبیلی",
+        "aali chambeli"
+      ],
+      "category": "Floral",
+      "price": 10850,
+      "description": "Floral fragrance with notes of jasmine, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Velvet Saffron",
+      "aliases": [
+        "مخملی زعفران",
+        "makhmali zafran"
+      ],
+      "category": "Oriental",
+      "price": 14500,
+      "description": "Oriental fragrance with notes of saffron, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Misty Rose",
+      "aliases": [
+        "دھند گلاب",
+        "dhund gulab"
+      ],
+      "category": "Floral",
+      "price": 8200,
+      "description": "Floral fragrance with notes of rose, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "aroma-house",
+      "name": "Golden Mint",
+      "aliases": [
+        "سنہری پودینہ",
+        "sunehri pudina"
+      ],
+      "category": "Fresh",
+      "price": 4400,
+      "description": "Fresh fragrance with notes of mint, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Misty Musk",
+      "aliases": [
+        "دھند مشک",
+        "dhund mushk"
+      ],
+      "category": "Woody",
+      "price": 8300,
+      "description": "Woody fragrance with notes of musk, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Silver Oud",
+      "aliases": [
+        "چاندی عود",
+        "chandi oud"
+      ],
+      "category": "Oriental",
+      "price": 7200,
+      "description": "Oriental fragrance with notes of oud, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Jasmine",
+      "aliases": [
+        "سرخ چنبیلی",
+        "surkh chambeli"
+      ],
+      "category": "Floral",
+      "price": 3750,
+      "description": "Floral fragrance with notes of jasmine, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Desert Amber",
+      "aliases": [
+        "صحرا عنبر",
+        "sehra anbar"
+      ],
+      "category": "Oriental",
+      "price": 6700,
+      "description": "Oriental fragrance with notes of amber, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Noble Oud",
+      "aliases": [
+        "عالی عود",
+        "aali oud"
+      ],
+      "category": "Oriental",
+      "price": 8800,
+      "description": "Oriental fragrance with notes of oud, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Lavender",
+      "aliases": [
+        "رات لیوینڈر",
+        "raat lavender"
+      ],
+      "category": "Floral",
+      "price": 10200,
+      "description": "Floral fragrance with notes of lavender, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Silver Amber",
+      "aliases": [
+        "چاندی عنبر",
+        "chandi anbar"
+      ],
+      "category": "Oriental",
+      "price": 8050,
+      "description": "Oriental fragrance with notes of amber, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Sandalwood",
+      "aliases": [
+        "رات صندل",
+        "raat sandal"
+      ],
+      "category": "Woody",
+      "price": 3050,
+      "description": "Woody fragrance with notes of sandalwood, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 53
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Amber",
+      "aliases": [
+        "شاہی عنبر",
+        "shahi anbar"
+      ],
+      "category": "Oriental",
+      "price": 9150,
+      "description": "Oriental fragrance with notes of amber, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Noble Amber",
+      "aliases": [
+        "عالی عنبر",
+        "aali anbar"
+      ],
+      "category": "Oriental",
+      "price": 7500,
+      "description": "Oriental fragrance with notes of amber, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Pearl Amber",
+      "aliases": [
+        "موتی عنبر",
+        "moti anbar"
+      ],
+      "category": "Oriental",
+      "price": 10550,
+      "description": "Oriental fragrance with notes of amber, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Citrus",
+      "aliases": [
+        "شاہی لیموں",
+        "shahi limon"
+      ],
+      "category": "Fresh",
+      "price": 7750,
+      "description": "Fresh fragrance with notes of citrus, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Desert Jasmine",
+      "aliases": [
+        "صحرا چنبیلی",
+        "sehra chambeli"
+      ],
+      "category": "Floral",
+      "price": 10800,
+      "description": "Floral fragrance with notes of jasmine, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Misty Mint",
+      "aliases": [
+        "دھند پودینہ",
+        "dhund pudina"
+      ],
+      "category": "Fresh",
+      "price": 4500,
+      "description": "Fresh fragrance with notes of mint, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Velvet Rose",
+      "aliases": [
+        "مخملی گلاب",
+        "makhmali gulab"
+      ],
+      "category": "Floral",
+      "price": 9950,
+      "description": "Floral fragrance with notes of rose, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Citrus",
+      "aliases": [
+        "رات لیموں",
+        "raat limon"
+      ],
+      "category": "Fresh",
+      "price": 10400,
+      "description": "Fresh fragrance with notes of citrus, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Vanilla",
+      "aliases": [
+        "شاہی ونیلا",
+        "shahi vanilla"
+      ],
+      "category": "Oriental",
+      "price": 10950,
+      "description": "Oriental fragrance with notes of vanilla, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Mint",
+      "aliases": [
+        "سرخ پودینہ",
+        "surkh pudina"
+      ],
+      "category": "Fresh",
+      "price": 9050,
+      "description": "Fresh fragrance with notes of mint, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Pearl Sandalwood",
+      "aliases": [
+        "موتی صندل",
+        "moti sandal"
+      ],
+      "category": "Woody",
+      "price": 3200,
+      "description": "Woody fragrance with notes of sandalwood, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Desert Sandalwood",
+      "aliases": [
+        "صحرا صندل",
+        "sehra sandal"
+      ],
+      "category": "Woody",
+      "price": 10200,
+      "description": "Woody fragrance with notes of sandalwood, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 48
+    },
+    {
+      "store": "aroma-house",
+      "name": "Pearl Vanilla",
+      "aliases": [
+        "موتی ونیلا",
+        "moti vanilla"
+      ],
+      "category": "Oriental",
+      "price": 11300,
+      "description": "Oriental fragrance with notes of vanilla, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Musk",
+      "aliases": [
+        "رات مشک",
+        "raat mushk"
+      ],
+      "category": "Woody",
+      "price": 8600,
+      "description": "Woody fragrance with notes of musk, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Misty Oud",
+      "aliases": [
+        "دھند عود",
+        "dhund oud"
+      ],
+      "category": "Oriental",
+      "price": 15650,
+      "description": "Oriental fragrance with notes of oud, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Pearl Musk",
+      "aliases": [
+        "موتی مشک",
+        "moti mushk"
+      ],
+      "category": "Woody",
+      "price": 3850,
+      "description": "Woody fragrance with notes of musk, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Desert Vanilla",
+      "aliases": [
+        "صحرا ونیلا",
+        "sehra vanilla"
+      ],
+      "category": "Oriental",
+      "price": 8950,
+      "description": "Oriental fragrance with notes of vanilla, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Vanilla",
+      "aliases": [
+        "سرخ ونیلا",
+        "surkh vanilla"
+      ],
+      "category": "Oriental",
+      "price": 11300,
+      "description": "Oriental fragrance with notes of vanilla, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Rose",
+      "aliases": [
+        "رات گلاب",
+        "raat gulab"
+      ],
+      "category": "Floral",
+      "price": 9750,
+      "description": "Floral fragrance with notes of rose, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Oud",
+      "aliases": [
+        "شاہی عود",
+        "shahi oud"
+      ],
+      "category": "Oriental",
+      "price": 8300,
+      "description": "Oriental fragrance with notes of oud, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Velvet Mint",
+      "aliases": [
+        "مخملی پودینہ",
+        "makhmali pudina"
+      ],
+      "category": "Fresh",
+      "price": 7850,
+      "description": "Fresh fragrance with notes of mint, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Saffron",
+      "aliases": [
+        "سرخ زعفران",
+        "surkh zafran"
+      ],
+      "category": "Oriental",
+      "price": 13600,
+      "description": "Oriental fragrance with notes of saffron, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Golden Vanilla",
+      "aliases": [
+        "سنہری ونیلا",
+        "sunehri vanilla"
+      ],
+      "category": "Oriental",
+      "price": 12300,
+      "description": "Oriental fragrance with notes of vanilla, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Noble Musk",
+      "aliases": [
+        "عالی مشک",
+        "aali mushk"
+      ],
+      "category": "Woody",
+      "price": 4600,
+      "description": "Woody fragrance with notes of musk, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Pearl Jasmine",
+      "aliases": [
+        "موتی چنبیلی",
+        "moti chambeli"
+      ],
+      "category": "Floral",
+      "price": 8050,
+      "description": "Floral fragrance with notes of jasmine, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "aroma-house",
+      "name": "Silver Mint",
+      "aliases": [
+        "چاندی پودینہ",
+        "chandi pudina"
+      ],
+      "category": "Fresh",
+      "price": 4950,
+      "description": "Fresh fragrance with notes of mint, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Misty Lavender",
+      "aliases": [
+        "دھند لیوینڈر",
+        "dhund lavender"
+      ],
+      "category": "Floral",
+      "price": 5550,
+      "description": "Floral fragrance with notes of lavender, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Desert Rose",
+      "aliases": [
+        "صحرا گلاب",
+        "sehra gulab"
+      ],
+      "category": "Floral",
+      "price": 4400,
+      "description": "Floral fragrance with notes of rose, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "aroma-house",
+      "name": "Silver Musk",
+      "aliases": [
+        "چاندی مشک",
+        "chandi mushk"
+      ],
+      "category": "Woody",
+      "price": 6950,
+      "description": "Woody fragrance with notes of musk, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Midnight Cedar",
+      "aliases": [
+        "رات دیودار",
+        "raat deodar"
+      ],
+      "category": "Woody",
+      "price": 7150,
+      "description": "Woody fragrance with notes of cedar, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Velvet Oud",
+      "aliases": [
+        "مخملی عود",
+        "makhmali oud"
+      ],
+      "category": "Oriental",
+      "price": 8650,
+      "description": "Oriental fragrance with notes of oud, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Lavender",
+      "aliases": [
+        "شاہی لیوینڈر",
+        "shahi lavender"
+      ],
+      "category": "Floral",
+      "price": 6400,
+      "description": "Floral fragrance with notes of lavender, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Musk",
+      "aliases": [
+        "سرخ مشک",
+        "surkh mushk"
+      ],
+      "category": "Woody",
+      "price": 10850,
+      "description": "Woody fragrance with notes of musk, suited for evening wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "aroma-house",
+      "name": "Desert Citrus",
+      "aliases": [
+        "صحرا لیموں",
+        "sehra limon"
+      ],
+      "category": "Fresh",
+      "price": 4200,
+      "description": "Fresh fragrance with notes of citrus, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 44
+    },
+    {
+      "store": "aroma-house",
+      "name": "Golden Oud",
+      "aliases": [
+        "سنہری عود",
+        "sunehri oud"
+      ],
+      "category": "Oriental",
+      "price": 14300,
+      "description": "Oriental fragrance with notes of oud, suited for weddings.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Noble Citrus",
+      "aliases": [
+        "عالی لیموں",
+        "aali limon"
+      ],
+      "category": "Fresh",
+      "price": 6900,
+      "description": "Fresh fragrance with notes of citrus, suited for winter nights.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Royal Sandalwood",
+      "aliases": [
+        "شاہی صندل",
+        "shahi sandal"
+      ],
+      "category": "Woody",
+      "price": 10300,
+      "description": "Woody fragrance with notes of sandalwood, suited for daily wear.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "aroma-house",
+      "name": "Misty Sandalwood",
+      "aliases": [
+        "دھند صندل",
+        "dhund sandal"
+      ],
+      "category": "Woody",
+      "price": 4950,
+      "description": "Woody fragrance with notes of sandalwood, suited for summer days.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "aroma-house",
+      "name": "Crimson Rose",
+      "aliases": [
+        "سرخ گلاب",
+        "surkh gulab"
+      ],
+      "category": "Floral",
+      "price": 3200,
+      "description": "Floral fragrance with notes of rose, suited for the office.",
+      "variants": "30ml, 50ml, 100ml",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    }
+  ],
+  "policies": [
+    {
+      "topic": "delivery_charges",
+      "key_facts": [
+        "250"
+      ],
+      "en": "Delivery charges are Rs 250 nationwide. Orders above Rs 5,000 get free delivery.",
+      "ur": "ڈیلیوری چارجز پورے ملک میں 250 روپے ہیں۔ 5,000 روپے سے زیادہ کے آرڈر پر ڈیلیوری مفت ہے۔",
+      "ro": "Delivery charges poore mulk mein Rs 250 hain. Rs 5,000 se zyada ke order par delivery free hai."
+    },
+    {
+      "topic": "cod",
+      "key_facts": [
+        "cash on delivery",
+        "cod",
+        "کیش آن ڈیلیوری"
+      ],
+      "en": "Cash on delivery (COD) is available in all major cities. You pay the rider when the parcel arrives.",
+      "ur": "تمام بڑے شہروں میں کیش آن ڈیلیوری (COD) دستیاب ہے۔ پارسل ملنے پر رائیڈر کو ادائیگی کریں۔",
+      "ro": "Cash on delivery (COD) tamam bare shehron mein available hai. Parcel milne par rider ko payment karein."
+    },
+    {
+      "topic": "returns",
+      "key_facts": [
+        "7"
+      ],
+      "en": "Returns are accepted within 7 days if the item is unused and in its original packaging.",
+      "ur": "استعمال شدہ نہ ہونے اور اصل پیکنگ میں ہونے کی صورت میں 7 دن کے اندر واپسی قبول کی جاتی ہے۔",
+      "ro": "Item unused ho aur original packing mein ho to 7 din ke andar return accept hota hai."
+    },
+    {
+      "topic": "delivery_time",
+      "key_facts": [
+        "3-5"
+      ],
+      "en": "Delivery takes 3-5 working days after the order is confirmed.",
+      "ur": "آرڈر کنفرم ہونے کے بعد ڈیلیوری میں 3-5 ورکنگ ڈیز لگتے ہیں۔",
+      "ro": "Order confirm hone ke baad delivery mein 3-5 working days lagte hain."
+    },
+    {
+      "topic": "exchange",
+      "key_facts": [
+        "exchange",
+        "تبدیل",
+        "48"
+      ],
+      "en": "Exchange is available for wrong or damaged items; please contact the store within 48 hours of delivery.",
+      "ur": "غلط یا خراب آئٹم کی تبدیلی ممکن ہے؛ براہ کرم ڈیلیوری کے 48 گھنٹوں کے اندر اسٹور سے رابطہ کریں۔",
+      "ro": "Galat ya kharab item ka exchange mumkin hai; barah-e-karam delivery ke 48 ghanton ke andar store se rabta karein."
+    },
+    {
+      "topic": "hours",
+      "key_facts": [
+        "10"
+      ],
+      "en": "Support is available from 10am to 8pm, Monday to Saturday.",
+      "ur": "سپورٹ پیر سے ہفتہ صبح 10 بجے سے رات 8 بجے تک دستیاب ہے۔",
+      "ro": "Support Monday se Saturday subah 10 baje se raat 8 baje tak available hai."
+    }
+  ],
+  "data_origin": "synthetic"
+}

@@ -1,0 +1,818 @@
+{
+  "id": "glow-corner",
+  "name": "Glow Corner (synthetic demo store)",
+  "vertical": "cosmetics",
+  "products": [
+    {
+      "store": "glow-corner",
+      "name": "Glow Nail Polish",
+      "aliases": [
+        "گلو نیل پالش",
+        "glow nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 650,
+      "description": "Glow nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Nude Lip Balm",
+      "aliases": [
+        "نیوڈ لپ بام",
+        "nude lip balm"
+      ],
+      "category": "Lip Balm",
+      "price": 1300,
+      "description": "Nude lip balm for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Foundation",
+      "aliases": [
+        "کورل فاؤنڈیشن",
+        "coral foundation"
+      ],
+      "category": "Foundation",
+      "price": 2400,
+      "description": "Coral foundation for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Glow Kajal",
+      "aliases": [
+        "گلو کاجل",
+        "glow kajal"
+      ],
+      "category": "Kajal",
+      "price": 950,
+      "description": "Glow kajal for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 38
+    },
+    {
+      "store": "glow-corner",
+      "name": "Classic Nail Polish",
+      "aliases": [
+        "کلاسک نیل پالش",
+        "classic nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 650,
+      "description": "Classic nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Berry Lip Balm",
+      "aliases": [
+        "بیری لپ بام",
+        "berry lip balm"
+      ],
+      "category": "Lip Balm",
+      "price": 600,
+      "description": "Berry lip balm for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Berry Moisturizer",
+      "aliases": [
+        "بیری موئسچرائزر",
+        "berry moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 2150,
+      "description": "Berry moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Nude Serum",
+      "aliases": [
+        "نیوڈ سیرم",
+        "nude serum"
+      ],
+      "category": "Serum",
+      "price": 5000,
+      "description": "Nude serum for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Lip Balm",
+      "aliases": [
+        "ہائیڈرا لپ بام",
+        "hydra lip balm"
+      ],
+      "category": "Lip Balm",
+      "price": 800,
+      "description": "Hydra lip balm for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Moisturizer",
+      "aliases": [
+        "کورل موئسچرائزر",
+        "coral moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 4200,
+      "description": "Coral moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Berry Compact Powder",
+      "aliases": [
+        "بیری کمپیکٹ پاؤڈر",
+        "berry compact powder"
+      ],
+      "category": "Compact Powder",
+      "price": 1300,
+      "description": "Berry compact powder for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Berry Face Wash",
+      "aliases": [
+        "بیری فیس واش",
+        "berry face wash"
+      ],
+      "category": "Face Wash",
+      "price": 1000,
+      "description": "Berry face wash for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Mascara",
+      "aliases": [
+        "ہائیڈرا مسکارا",
+        "hydra mascara"
+      ],
+      "category": "Mascara",
+      "price": 1550,
+      "description": "Hydra mascara for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Matte Nail Polish",
+      "aliases": [
+        "میٹ نیل پالش",
+        "matte nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 800,
+      "description": "Matte nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Compact Powder",
+      "aliases": [
+        "کورل کمپیکٹ پاؤڈر",
+        "coral compact powder"
+      ],
+      "category": "Compact Powder",
+      "price": 3500,
+      "description": "Coral compact powder for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Nail Polish",
+      "aliases": [
+        "ہائیڈرا نیل پالش",
+        "hydra nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 1700,
+      "description": "Hydra nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Pure Lip Balm",
+      "aliases": [
+        "خالص لپ بام",
+        "khalis lip balm"
+      ],
+      "category": "Lip Balm",
+      "price": 400,
+      "description": "Pure lip balm for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Compact Powder",
+      "aliases": [
+        "ہائیڈرا کمپیکٹ پاؤڈر",
+        "hydra compact powder"
+      ],
+      "category": "Compact Powder",
+      "price": 2700,
+      "description": "Hydra compact powder for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Berry Kajal",
+      "aliases": [
+        "بیری کاجل",
+        "berry kajal"
+      ],
+      "category": "Kajal",
+      "price": 900,
+      "description": "Berry kajal for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Mascara",
+      "aliases": [
+        "کورل مسکارا",
+        "coral mascara"
+      ],
+      "category": "Mascara",
+      "price": 2900,
+      "description": "Coral mascara for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Lipstick",
+      "aliases": [
+        "ہائیڈرا لپ اسٹک",
+        "hydra lipstick"
+      ],
+      "category": "Lipstick",
+      "price": 3400,
+      "description": "Hydra lipstick for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Rose Mascara",
+      "aliases": [
+        "گلاب مسکارا",
+        "gulab mascara"
+      ],
+      "category": "Mascara",
+      "price": 1200,
+      "description": "Rose mascara for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Classic Compact Powder",
+      "aliases": [
+        "کلاسک کمپیکٹ پاؤڈر",
+        "classic compact powder"
+      ],
+      "category": "Compact Powder",
+      "price": 1400,
+      "description": "Classic compact powder for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Matte Lip Balm",
+      "aliases": [
+        "میٹ لپ بام",
+        "matte lip balm"
+      ],
+      "category": "Lip Balm",
+      "price": 1350,
+      "description": "Matte lip balm for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Velvet Nail Polish",
+      "aliases": [
+        "مخمل نیل پالش",
+        "makhmal nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 1050,
+      "description": "Velvet nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Nude Nail Polish",
+      "aliases": [
+        "نیوڈ نیل پالش",
+        "nude nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 850,
+      "description": "Nude nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Kajal",
+      "aliases": [
+        "ہائیڈرا کاجل",
+        "hydra kajal"
+      ],
+      "category": "Kajal",
+      "price": 950,
+      "description": "Hydra kajal for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Hydra Serum",
+      "aliases": [
+        "ہائیڈرا سیرم",
+        "hydra serum"
+      ],
+      "category": "Serum",
+      "price": 5800,
+      "description": "Hydra serum for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Serum",
+      "aliases": [
+        "کورل سیرم",
+        "coral serum"
+      ],
+      "category": "Serum",
+      "price": 5750,
+      "description": "Coral serum for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Matte Serum",
+      "aliases": [
+        "میٹ سیرم",
+        "matte serum"
+      ],
+      "category": "Serum",
+      "price": 6150,
+      "description": "Matte serum for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Pure Lipstick",
+      "aliases": [
+        "خالص لپ اسٹک",
+        "khalis lipstick"
+      ],
+      "category": "Lipstick",
+      "price": 1900,
+      "description": "Pure lipstick for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Nude Moisturizer",
+      "aliases": [
+        "نیوڈ موئسچرائزر",
+        "nude moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 4000,
+      "description": "Nude moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Matte Compact Powder",
+      "aliases": [
+        "میٹ کمپیکٹ پاؤڈر",
+        "matte compact powder"
+      ],
+      "category": "Compact Powder",
+      "price": 3250,
+      "description": "Matte compact powder for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Pure Nail Polish",
+      "aliases": [
+        "خالص نیل پالش",
+        "khalis nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 1350,
+      "description": "Pure nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Velvet Moisturizer",
+      "aliases": [
+        "مخمل موئسچرائزر",
+        "makhmal moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 1900,
+      "description": "Velvet moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Matte Lipstick",
+      "aliases": [
+        "میٹ لپ اسٹک",
+        "matte lipstick"
+      ],
+      "category": "Lipstick",
+      "price": 1150,
+      "description": "Matte lipstick for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Nail Polish",
+      "aliases": [
+        "کورل نیل پالش",
+        "coral nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 700,
+      "description": "Coral nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Berry Nail Polish",
+      "aliases": [
+        "بیری نیل پالش",
+        "berry nail polish"
+      ],
+      "category": "Nail Polish",
+      "price": 1700,
+      "description": "Berry nail polish for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Matte Moisturizer",
+      "aliases": [
+        "میٹ موئسچرائزر",
+        "matte moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 3200,
+      "description": "Matte moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Rose Moisturizer",
+      "aliases": [
+        "گلاب موئسچرائزر",
+        "gulab moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 4100,
+      "description": "Rose moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Nude Compact Powder",
+      "aliases": [
+        "نیوڈ کمپیکٹ پاؤڈر",
+        "nude compact powder"
+      ],
+      "category": "Compact Powder",
+      "price": 2550,
+      "description": "Nude compact powder for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 2
+    },
+    {
+      "store": "glow-corner",
+      "name": "Velvet Foundation",
+      "aliases": [
+        "مخمل فاؤنڈیشن",
+        "makhmal foundation"
+      ],
+      "category": "Foundation",
+      "price": 4700,
+      "description": "Velvet foundation for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 53
+    },
+    {
+      "store": "glow-corner",
+      "name": "Glow Lip Balm",
+      "aliases": [
+        "گلو لپ بام",
+        "glow lip balm"
+      ],
+      "category": "Lip Balm",
+      "price": 1050,
+      "description": "Glow lip balm for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 4
+    },
+    {
+      "store": "glow-corner",
+      "name": "Pure Mascara",
+      "aliases": [
+        "خالص مسکارا",
+        "khalis mascara"
+      ],
+      "category": "Mascara",
+      "price": 1250,
+      "description": "Pure mascara for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 3
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Face Wash",
+      "aliases": [
+        "کورل فیس واش",
+        "coral face wash"
+      ],
+      "category": "Face Wash",
+      "price": 1350,
+      "description": "Coral face wash for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Glow Moisturizer",
+      "aliases": [
+        "گلو موئسچرائزر",
+        "glow moisturizer"
+      ],
+      "category": "Moisturizer",
+      "price": 2650,
+      "description": "Glow moisturizer for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Pure Foundation",
+      "aliases": [
+        "خالص فاؤنڈیشن",
+        "khalis foundation"
+      ],
+      "category": "Foundation",
+      "price": 5700,
+      "description": "Pure foundation for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 0
+    },
+    {
+      "store": "glow-corner",
+      "name": "Pure Face Wash",
+      "aliases": [
+        "خالص فیس واش",
+        "khalis face wash"
+      ],
+      "category": "Face Wash",
+      "price": 1750,
+      "description": "Pure face wash for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Coral Lipstick",
+      "aliases": [
+        "کورل لپ اسٹک",
+        "coral lipstick"
+      ],
+      "category": "Lipstick",
+      "price": 2750,
+      "description": "Coral lipstick for everyday use.",
+      "variants": "Standard size",
+      "in_stock": false,
+      "stale": false,
+      "days_since_verified": 1
+    },
+    {
+      "store": "glow-corner",
+      "name": "Classic Serum",
+      "aliases": [
+        "کلاسک سیرم",
+        "classic serum"
+      ],
+      "category": "Serum",
+      "price": 4550,
+      "description": "Classic serum for everyday use.",
+      "variants": "Standard size",
+      "in_stock": true,
+      "stale": true,
+      "days_since_verified": 50
+    }
+  ],
+  "policies": [
+    {
+      "topic": "delivery_charges",
+      "key_facts": [
+        "200"
+      ],
+      "en": "Delivery charges are Rs 200 nationwide. Orders above Rs 4,000 get free delivery.",
+      "ur": "ڈیلیوری چارجز پورے ملک میں 200 روپے ہیں۔ 4,000 روپے سے زیادہ کے آرڈر پر ڈیلیوری مفت ہے۔",
+      "ro": "Delivery charges poore mulk mein Rs 200 hain. Rs 4,000 se zyada ke order par delivery free hai."
+    },
+    {
+      "topic": "cod",
+      "key_facts": [
+        "cash on delivery",
+        "cod",
+        "کیش آن ڈیلیوری"
+      ],
+      "en": "Cash on delivery (COD) is available in all major cities. You pay the rider when the parcel arrives.",
+      "ur": "تمام بڑے شہروں میں کیش آن ڈیلیوری (COD) دستیاب ہے۔ پارسل ملنے پر رائیڈر کو ادائیگی کریں۔",
+      "ro": "Cash on delivery (COD) tamam bare shehron mein available hai. Parcel milne par rider ko payment karein."
+    },
+    {
+      "topic": "returns",
+      "key_facts": [
+        "5"
+      ],
+      "en": "Returns are accepted within 5 days if the item is unused and in its original packaging.",
+      "ur": "استعمال شدہ نہ ہونے اور اصل پیکنگ میں ہونے کی صورت میں 5 دن کے اندر واپسی قبول کی جاتی ہے۔",
+      "ro": "Item unused ho aur original packing mein ho to 5 din ke andar return accept hota hai."
+    },
+    {
+      "topic": "delivery_time",
+      "key_facts": [
+        "2-4"
+      ],
+      "en": "Delivery takes 2-4 working days after the order is confirmed.",
+      "ur": "آرڈر کنفرم ہونے کے بعد ڈیلیوری میں 2-4 ورکنگ ڈیز لگتے ہیں۔",
+      "ro": "Order confirm hone ke baad delivery mein 2-4 working days lagte hain."
+    },
+    {
+      "topic": "exchange",
+      "key_facts": [
+        "exchange",
+        "تبدیل",
+        "48"
+      ],
+      "en": "Exchange is available for wrong or damaged items; please contact the store within 48 hours of delivery.",
+      "ur": "غلط یا خراب آئٹم کی تبدیلی ممکن ہے؛ براہ کرم ڈیلیوری کے 48 گھنٹوں کے اندر اسٹور سے رابطہ کریں۔",
+      "ro": "Galat ya kharab item ka exchange mumkin hai; barah-e-karam delivery ke 48 ghanton ke andar store se rabta karein."
+    },
+    {
+      "topic": "hours",
+      "key_facts": [
+        "10"
+      ],
+      "en": "Support is available from 10am to 8pm, Monday to Saturday.",
+      "ur": "سپورٹ پیر سے ہفتہ صبح 10 بجے سے رات 8 بجے تک دستیاب ہے۔",
+      "ro": "Support Monday se Saturday subah 10 baje se raat 8 baje tak available hai."
+    }
+  ],
+  "data_origin": "synthetic"
+}
