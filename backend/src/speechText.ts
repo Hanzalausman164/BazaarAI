@@ -1,42 +1,21 @@
-// Prepares Roman Urdu replies for text-to-speech.
-// A voice reading Roman Urdu letters pronounces them with an English accent. Converting the reply to Urdu script
-// lets an Urdu voice read it properly. Product names, brand names and numbers are kept exactly as they are.
-import type { LlmProvider, MockMeta } from "./llm/types.ts";
+// Prepares a reply for text-to-speech: symbols and abbreviations become speakable words.
+// Language handling itself is left to the Gemini TTS model, which reads Urdu, Roman Urdu and English in ONE pass
+// (no switching between voices, so no pause in the middle of a mixed sentence).
 
-const SYSTEM = [
-  "You convert a customer-support reply written in Roman Urdu into Urdu (Arabic/Nastaliq script) so a text-to-speech voice can read it aloud.",
-  "Rules:",
-  "- Translate the words faithfully. Do not add, remove or change any information.",
-  "- Keep product names, brand names and codes (for example \"Golden Amber\" or \"COD\") exactly as written, in Latin letters.",
-  "- Keep every number exactly as written (same digits). Write prices as \"<number> روپے\".",
-  "- Output only the Urdu text. No quotes, no notes.",
-].join("\n");
+const URDU_CHAR = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
 
-const ARABIC_SCRIPT = /[؀-ۿ]/;
-const digitsOf = (s: string) => (s.replace(/(\d),(?=\d{3})/g, "$1").match(/\d+/g) ?? []).join(",");
-
-const cache = new Map<string, string>();
-const CACHE_MAX = 300;
-
-const DUMMY_META: MockMeta = {
-  mode: "no_retrieval", query: "", lang: "ro", budget: null, matched: null, candidates: [], policies: [], quantity: null, requestedCategory: null,
-};
-
-/** Returns the Urdu-script version of a Roman Urdu reply, or the original text with converted=false when that is not possible or not safe. */
-export async function toSpokenUrdu(provider: LlmProvider, text: string): Promise<{ text: string; converted: boolean }> {
-  const src = text.trim().slice(0, 700);
-  if (!src || ARABIC_SCRIPT.test(src) || provider.name.startsWith("mock")) return { text: src, converted: false };
-  const hit = cache.get(src);
-  if (hit) return { text: hit, converted: true };
-  let out = "";
-  try {
-    out = (await provider.generate({ system: SYSTEM, user: src, meta: DUMMY_META })).trim().replace(/^```\w*\n?|```$/g, "").trim();
-  } catch {
-    return { text: src, converted: false };
-  }
-  // safety checks: must be Urdu script, must keep every number, must not balloon
-  if (!ARABIC_SCRIPT.test(out) || out.length > src.length * 3 || digitsOf(out) !== digitsOf(src)) return { text: src, converted: false };
-  if (cache.size >= CACHE_MAX) cache.delete(cache.keys().next().value as string);
-  cache.set(src, out);
-  return { text: out, converted: true };
+export function prepareForSpeech(text: string): string {
+  const urdu = URDU_CHAR.test(text);
+  const roman = !urdu && /\b(hai|hain|kya|ki|ka|ke|aap|iski|qeemat|abhi)\b/i.test(text);
+  const rupees = urdu ? "روپے" : roman ? "rupay" : "rupees";
+  return text
+    .replace(/[*_`#>~|]/g, " ")                                     // markdown noise
+    .replace(/\p{Extended_Pictographic}|\uFE0F/gu, " ")            // emoji
+    .replace(/(\d),(?=\d{3}\b)/g, "$1")                            // 9,500 -> 9500
+    .replace(/(?:\bRs\.?|\bPKR|₨)\s*(\d+(?:\.\d+)?)/gi, `$1 ${rupees}`)
+    .replace(/(\d+(?:\.\d+)?)\s*(?:\bRs\b\.?|\bPKR\b)/gi, `$1 ${rupees}`)
+    .replace(/\bCOD\b/g, urdu ? "سی او ڈی" : "C O D")
+    .replace(/\bFAQ\b/g, urdu ? "ایف اے کیو" : "F A Q")
+    .replace(/\s+/g, " ")
+    .trim();
 }

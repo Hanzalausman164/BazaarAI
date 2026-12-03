@@ -35,19 +35,24 @@ export default function ChatWidget({ storeId, storeName, vertical }: { storeId: 
   const [voiceLang, setVoiceLang] = useState<VoiceLang>("ur");
   const [autoSpeak, setAutoSpeak] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
+  const [voiceInfo, setVoiceInfo] = useState<string | null>(null); // informational, e.g. "using the browser voice"
   const bottom = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const v = verticalOf(vertical);
 
   const tts = useSpeechSynthesis();
   const stt = useSpeechRecognition((text) => send(text, true));
+  // the mic switched to (or back from) the browser's own recognition: show it in the calm info line
+  useEffect(() => { if (stt.notice) setVoiceInfo(stt.notice); }, [stt.notice]);
 
   useEffect(() => { bottom.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [msgs, busy, stt.interim, stt.transcribing]);
 
   async function speakMsg(m: Msg, id: number) {
     if (tts.speakingId === id) { tts.cancel(); return; }
-    const ok = await tts.speak(m.text, id, m.lang);
-    if (!ok) setNotice("No Urdu voice is installed on this device. On Windows: Settings → Time & language → Speech → Add voices → Urdu.");
+    const r = await tts.speak(m.text, id, m.lang);
+    if (!r.ok) setNotice(r.error ?? "Could not play the voice.");
+    else if (r.notice) setVoiceInfo(r.notice);        // switched to the browser voice: say so once, calmly
+    else if (r.engine === "gemini") setVoiceInfo(null); // Gemini's voice is back
   }
 
   async function send(text: string, viaVoice = false) {
@@ -204,6 +209,13 @@ export default function ChatWidget({ storeId, storeName, vertical }: { storeId: 
           {!stt.error && <button onClick={() => setNotice(null)} aria-label="Dismiss" className="opacity-70 hover:opacity-100"><Icon name="x" size={14} /></button>}
         </div>
       )}
+      {!status && voiceInfo && (
+        <div className="flex items-start gap-2 border-t px-4 py-2 text-xs muted" style={{ borderColor: "var(--line)", background: "var(--surface-2)" }} role="status">
+          <Icon name="volume" size={14} style={{ marginTop: 1, flexShrink: 0 }} />
+          <span className="flex-1">{voiceInfo}</span>
+          <button onClick={() => setVoiceInfo(null)} aria-label="Dismiss" className="opacity-70 hover:opacity-100"><Icon name="x" size={14} /></button>
+        </div>
+      )}
 
       {/* composer */}
       <form className="border-t p-3" style={{ borderColor: "var(--line)" }} onSubmit={(e) => { e.preventDefault(); send(input); }}>
@@ -215,7 +227,7 @@ export default function ChatWidget({ storeId, storeName, vertical }: { storeId: 
               disabled={busy || stt.transcribing}
               className={`btn btn-icon shrink-0 ${stt.listening ? "recording" : ""}`}
               aria-label={stt.listening ? "Stop listening" : "Speak your message"}
-              title={stt.listening ? "Stop" : `Speak (${VOICE_LANGS.find((l) => l[0] === voiceLang)?.[2]})`}
+              title={stt.listening ? "Stop" : `Speak (${VOICE_LANGS.find((l) => l[0] === voiceLang)?.[2]})${stt.engine === "browser" ? " · browser speech recognition" : ""}`}
             >
               <Icon name={stt.listening ? "stop" : "mic"} size={18} />
             </button>

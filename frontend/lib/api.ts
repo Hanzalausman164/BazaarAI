@@ -26,6 +26,11 @@ export type Escalation = { id: number; question: string; reason: string; status:
 export type Stats = { products: number; out_of_stock: number; pending_orders: number; open_escalations: number; conversations: number; stale_products: number; policies_to_review?: number };
 export type Proposal = { product_id: number; product_name: string; changes: { price?: number; in_stock?: boolean } };
 
+/** Error from the backend, keeping the HTTP status and response body (e.g. a 429 with retry_after_s). */
+export class ApiError extends Error {
+  constructor(message: string, readonly status: number, readonly data: unknown) { super(message); }
+}
+
 export async function api<T = any>(path: string, opts: { method?: string; body?: unknown; token?: string; csv?: string } = {}): Promise<T> {
   const headers: Record<string, string> = {};
   if (opts.token) headers["x-merchant-token"] = opts.token;
@@ -34,6 +39,6 @@ export async function api<T = any>(path: string, opts: { method?: string; body?:
   else if (opts.body !== undefined) { headers["content-type"] = "application/json"; body = JSON.stringify(opts.body); }
   const res = await fetch(`${API}${path}`, { method: opts.method ?? (body ? "POST" : "GET"), headers, body });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error((data as any)?.error ?? `Request failed (${res.status})`);
+  if (!res.ok) throw new ApiError((data as any)?.error ?? `Request failed (${res.status})`, res.status, data);
   return data as T;
 }

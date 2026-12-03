@@ -86,7 +86,7 @@ status are in `docs/ARCHITECTURE.md` ("Store import") and `docs/DATASETS.md` ("R
 
 ```bash
 cd backend
-npm test            # 104 tests: grounding, stale data, injection, order flow, CSV, API, judges, Shopify + WooCommerce import
+npm test            # 103 tests: grounding, stale data, injection, order flow, CSV, API, judges, Shopify + WooCommerce import
 npm run typecheck
 ```
 
@@ -127,5 +127,11 @@ Details: `docs/ARCHITECTURE.md`.
 - Not implemented (future work): WhatsApp, photo-to-catalog extraction, other platforms (Wix, Squarespace, Daraz), scheduled sync, reminder notifications, payments.
 - The dashboard UI was checked through a production build and API tests, not through a full browser test suite.
 
-## Voice: how replies are read aloud
-The Listen button speaks each reply with the browser's voices. A reply is split into Urdu-script and English runs, and each run is read by a matching voice, so "Rs", COD and product names inside an Urdu sentence are pronounced correctly (`frontend/lib/speechText.ts`). Prices are spoken as words ("9500 روپے" / "9500 rupees"). Roman Urdu replies are first converted to Urdu script by the backend (`POST /api/speech-text`, `backend/src/speechText.ts`) because a voice reading Roman letters has an English accent; the conversion is rejected and the original text is used if the model changes any number. With the offline mock provider no conversion happens. Needs an Urdu voice installed on the device (Windows: Settings → Time & language → Speech).
+## Voice: Gemini only
+Voice input and voice output both go through the backend and Gemini (`GEMINI_API_KEY`). The browser's own speech recognition and speech synthesis are not used, because they changed voice (and paused 1–2 seconds) inside replies that mix Urdu and English, and they depended on the browser and the voices installed on the device.
+- **Speak:** the mic button records audio, converts it to WAV in the browser and sends it to `POST /api/transcribe` (Gemini). Pick Urdu, Roman Urdu or English before speaking; it decides the script of the transcript.
+- **Listen:** the speaker button sends the whole reply to `POST /api/tts` (Gemini text-to-speech), so Urdu, Roman Urdu and English words in one reply are spoken in a single pass by one voice. Prices are spoken as words ("9500 روپے" / "9500 rupay" / "9500 rupees") and COD as letters. Audio is cached per reply.
+- **Voice fallback:** Gemini's free tier allows only about 10 voice requests per model per day. The backend tries each TTS model in turn (each has its own quota) and parks a model until Google's retry time after a 429. When all are used up, `/api/tts` returns `429 {quota: true, retry_after_s}` at once and the chat reads replies with the browser's built-in voice (Urdu script needs an Urdu voice installed), switching back to Gemini automatically when the quota returns.
+- **Mic fallback:** voice input works the same way. When Gemini's transcription quota is used up, `/api/transcribe` returns `429 {quota: true, retry_after_s}` at once and the mic switches to the browser's own speech recognition (Chrome/Edge) until the retry time, then back to Gemini. The recording that hit the limit can't be re-used, so the user is asked to say it once more. The browser's recognition writes Urdu speech in Urdu script (no Roman Urdu), and in some browsers (Brave, Opera, VS Code's browser, behind a VPN) it can't reach its server at all; then the chat says to type instead.
+- **Settings (optional):** `GEMINI_TTS_MODEL` (default: tries `gemini-3.8-flash-tts`, then `gemini-3.8-flash-lite-tts`, then `gemini-2.5-flash-preview-tts`) and `GEMINI_TTS_VOICE` (default `Kore`).
+- **Not verified:** this was tested with a mocked Gemini response only. Check the audio quality of Urdu and Roman Urdu with your own key; Urdu is not confirmed in the TTS language list I could read.
