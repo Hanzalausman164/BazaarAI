@@ -41,7 +41,7 @@ policies, product names mentioned in recommendations, forbidden prices in advers
 
 ## Current status
 
-- Harness, judges and 104 automated tests are implemented and passing.
+- Harness, judges and 103 automated tests are implemented and passing.
 - An **offline pipeline check with the mock provider** runs end to end. Those numbers are not results (the mock is rule-based and was written alongside the question templates).
 - **The real-LLM run has not been done.** It needs your API key. Paste the resulting table into the report and say which model produced it.
 

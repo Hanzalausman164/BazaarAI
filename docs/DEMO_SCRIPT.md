@@ -27,4 +27,4 @@ In the dashboard, Orders now shows a pending COD request. Note: nothing was stor
 4. Products tab: show CSV import with `backend/data/catalogs/clothing.csv`.
 
 ## 5. Evidence (0.5 min)
-Show `npm test` (104 passing) and the evaluation report: BazaarAI vs the two baselines, split by language. Say which provider produced the numbers.
+Show `npm test` (103 passing) and the evaluation report: BazaarAI vs the two baselines, split by language. Say which provider produced the numbers.

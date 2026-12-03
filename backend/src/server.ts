@@ -12,8 +12,8 @@ import { syncImported, proposeAliases, applyAliases } from "./importSync.ts";
 import { fetchStoreProducts, parseImportFile, type PlatformChoice } from "./importers.ts";
 import * as catalogChat from "./catalogChat.ts";
 import fs from "node:fs";
-import { transcribe, transcriptionAvailable } from "./transcribe.ts";
-import { toSpokenUrdu } from "./speechText.ts";
+import { transcribe, transcriptionAvailable, TranscribeQuotaError } from "./transcribe.ts";
+import { synthesizeSpeech, ttsAvailable, TtsQuotaError } from "./tts.ts";
 
 const SID = (req: { params: unknown }) => (req.params as Record<string, string>).sid;
 
@@ -34,6 +34,8 @@ export function createApp(db: Db, provider: LlmProvider, merchantToken = process
     try {
       res.json({ text: await transcribe(parsed.data.audio, parsed.data.mimeType, parsed.data.lang) });
     } catch (e: any) {
+      // quota used up: say so with a retry time, so the browser switches to its own speech recognition
+      if (e instanceof TranscribeQuotaError) return res.status(429).json({ error: e.message, quota: true, retry_after_s: Math.ceil(e.retryAfterS) });
       console.error(e);
       const m = String(e?.message ?? "");
       const why =
@@ -47,18 +49,35 @@ export function createApp(db: Db, provider: LlmProvider, merchantToken = process
   app.use(express.json({ limit: "1mb" }));
   app.use(express.text({ type: ["text/csv", "text/plain"], limit: "2mb" }));
 
-  // ---- text-to-speech helper: Roman Urdu reply -> Urdu script, so an Urdu voice can read it (see speechText.ts)
-  const SpeechTextIn = z.object({ text: z.string().min(1).max(700) });
-  app.post("/api/speech-text", async (req, res) => {
-    const parsed = SpeechTextIn.safeParse(req.body);
+  // ---- text-to-speech with Gemini: one request per reply (mixed Urdu / Roman Urdu / English in one pass)
+  const TtsIn = z.object({ text: z.string().min(1).max(700), lang: z.enum(["ur", "ro", "en"]).default("ur") });
+  const ttsCache = new Map<string, string>();
+  app.post("/api/tts", async (req, res) => {
+    if (!ttsAvailable()) return res.status(503).json({ error: "Voice output is not configured on the server (set GEMINI_API_KEY)." });
+    const parsed = TtsIn.safeParse(req.body);
     if (!parsed.success) return res.status(400).json({ error: "text required (max 700 characters)" });
-    res.json(await toSpokenUrdu(provider, parsed.data.text));
+    const key = `${parsed.data.lang}|${parsed.data.text}`;
+    const hit = ttsCache.get(key);
+    if (hit) return res.json({ audio: hit, mimeType: "audio/wav" });
+    try {
+      const wav = (await synthesizeSpeech(parsed.data.text, parsed.data.lang)).toString("base64");
+      if (ttsCache.size >= 100) ttsCache.delete(ttsCache.keys().next().value as string);
+      ttsCache.set(key, wav);
+      res.json({ audio: wav, mimeType: "audio/wav" });
+    } catch (e: any) {
+      // quota used up on every voice model: say so with a retry time, so the browser falls back to its own voice
+      if (e instanceof TtsQuotaError) return res.status(429).json({ error: e.message, quota: true, retry_after_s: Math.ceil(e.retryAfterS) });
+      console.error(e);
+      const m = String(e?.message ?? "");
+      const why = /API key not valid|401|403/.test(m) ? " (the API key was rejected; see backend log)" : "";
+      res.status(502).json({ error: `Could not generate the voice${why}. See the backend log.` });
+    }
   });
 
   const store = (id: string) => db.prepare("SELECT * FROM stores WHERE id=?").get(id) as unknown as StoreRow | undefined;
 
   // ---- public endpoints (customer-facing)
-  app.get("/api/health", (_q, r) => r.json({ ok: true, provider: provider.name, transcription: transcriptionAvailable() }));
+  app.get("/api/health", (_q, r) => r.json({ ok: true, provider: provider.name, transcription: transcriptionAvailable(), tts: ttsAvailable() }));
   app.get("/api/stores", (_q, r) => r.json(db.prepare("SELECT id, name, vertical, data_origin FROM stores").all()));
 
   // ---- create a (real) store from the website. Demo-grade auth: the shared merchant token.

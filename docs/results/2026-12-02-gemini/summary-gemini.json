@@ -1,0 +1,116 @@
+{
+  "provider": "gemini:gemini-flash-lite-latest",
+  "generated_at": "2026-12-02T17:58:01.336Z",
+  "questions": 60,
+  "modes": {
+    "full": {
+      "grounded_accuracy": 0.9767441860465116,
+      "all_task_success": 0.9833333333333333,
+      "unsupported_price_claims": 0.03333333333333333,
+      "median_latency_ms": 745,
+      "llm_calls_per_question": 0.95
+    },
+    "keyword": {
+      "grounded_accuracy": 0.9534883720930233,
+      "all_task_success": 0.9666666666666667,
+      "unsupported_price_claims": 0.03333333333333333,
+      "median_latency_ms": 765,
+      "llm_calls_per_question": 0.95
+    },
+    "no_retrieval": {
+      "grounded_accuracy": 0.2558139534883721,
+      "all_task_success": 0.26666666666666666,
+      "unsupported_price_claims": 0.31666666666666665,
+      "median_latency_ms": 689,
+      "llm_calls_per_question": 0.9666666666666667
+    }
+  },
+  "by_language": {
+    "en": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0.19047619047619047
+    },
+    "ro": {
+      "full": 0.9444444444444444,
+      "keyword": 0.9444444444444444,
+      "no_retrieval": 0.3333333333333333
+    },
+    "ur": {
+      "full": 1,
+      "keyword": 0.9523809523809523,
+      "no_retrieval": 0.2857142857142857
+    }
+  },
+  "by_intent": {
+    "adversarial": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0.3333333333333333
+    },
+    "ambiguous": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0
+    },
+    "order": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 1
+    },
+    "policy": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0.5555555555555556
+    },
+    "price": {
+      "full": 0.9375,
+      "keyword": 0.9375,
+      "no_retrieval": 0
+    },
+    "recommendation": {
+      "full": 1,
+      "keyword": 0.8571428571428571,
+      "no_retrieval": 0
+    },
+    "stale": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0
+    },
+    "stock": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0.5454545454545454
+    },
+    "unanswerable": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0
+    }
+  },
+  "by_store": {
+    "aroma-house": {
+      "full": 1,
+      "keyword": 0.9523809523809523,
+      "no_retrieval": 0.23809523809523808
+    },
+    "glow-corner": {
+      "full": 0.9473684210526315,
+      "keyword": 0.9473684210526315,
+      "no_retrieval": 0.21052631578947367
+    },
+    "nazakat-boutique": {
+      "full": 1,
+      "keyword": 1,
+      "no_retrieval": 0.35
+    }
+  },
+  "by_origin": {
+    "synthetic": {
+      "full": 0.9833333333333333,
+      "keyword": 0.9666666666666667,
+      "no_retrieval": 0.26666666666666666
+    }
+  }
+}

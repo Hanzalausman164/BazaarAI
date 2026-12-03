@@ -1,6 +1,5 @@
-// Server-side speech-to-text, used when the browser's own speech recognition is unavailable
-// (Firefox, Brave, Opera, VPN/firewall blocking Google's speech servers, etc.).
-// Uses Gemini (GEMINI_API_KEY) or OpenAI Whisper (OPENAI_API_KEY), whichever key is set.
+// Speech-to-text with Gemini (GEMINI_API_KEY). When its free quota is used up, /api/transcribe answers
+// 429 {quota, retry_after_s} at once and the frontend switches to the browser's own speech recognition.
 
 import { withGeminiFallback } from "./llm/providers.ts";
 
@@ -13,13 +12,36 @@ const SCRIPT_RULE: Record<ScriptHint, string> = {
 };
 
 export function transcriptionAvailable() {
-  return !!(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY);
+  return !!process.env.GEMINI_API_KEY;
+}
+
+/** Gemini's transcription quota is used up; the browser's own speech recognition can take over until then. */
+export class TranscribeQuotaError extends Error {
+  constructor(readonly retryAfterS: number) { super(`Gemini voice-typing quota reached; try again in about ${Math.ceil(retryAfterS / 60)} min`); }
+}
+let pausedUntil = 0; // after a 429, answer at once (no slow request) until Google's retry time
+/** For tests. */
+export function resetTranscribeState() { pausedUntil = 0; }
+/** Google's 429 carries RetryInfo.retryDelay like "9276s"; default to 10 minutes if it's missing. */
+function retryDelaySeconds(message: string): number {
+  const m = /"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"/.exec(message);
+  return m ? Math.max(30, Math.ceil(Number(m[1]))) : 600;
 }
 
 export async function transcribe(audioB64: string, mimeType: string, hint: ScriptHint): Promise<string> {
-  if (process.env.GEMINI_API_KEY) return geminiTranscribe(audioB64, mimeType, hint);
-  if (process.env.OPENAI_API_KEY) return whisperTranscribe(audioB64, mimeType, hint);
-  throw new Error("No transcription provider: set GEMINI_API_KEY or OPENAI_API_KEY on the backend");
+  if (!process.env.GEMINI_API_KEY) throw new Error("No transcription provider: set GEMINI_API_KEY on the backend");
+  if (Date.now() < pausedUntil) throw new TranscribeQuotaError((pausedUntil - Date.now()) / 1000);
+  try {
+    return await geminiTranscribe(audioB64, mimeType, hint);
+  } catch (e: any) {
+    const msg = String(e?.message ?? "");
+    if (/^429\b/.test(msg)) {
+      const s = retryDelaySeconds(msg);
+      pausedUntil = Date.now() + s * 1000;
+      throw new TranscribeQuotaError(s);
+    }
+    throw e;
+  }
 }
 
 async function geminiTranscribe(audioB64: string, mimeType: string, hint: ScriptHint) {
@@ -41,24 +63,12 @@ async function geminiTranscribeWith(model: string, audioB64: string, mimeType: s
       generationConfig: { temperature: 0 },
     }),
   });
-  if (!res.ok) throw new Error(`${res.status} Gemini:${(await res.text().catch(() => "")).slice(0, 200)}`);
+  if (!res.ok) {
+    const body = await res.text().catch(() => "");
+    // keep Google's RetryInfo (it sits at the end of the body) so a 429 can say when to retry
+    const retry = /"retryDelay"\s*:\s*"[\d.]+s"/.exec(body)?.[0] ?? "";
+    throw new Error(`${res.status} Gemini:${body.slice(0, 200)}${retry ? ` ${retry}` : ""}`);
+  }
   const j: any = await res.json();
   return String(j?.candidates?.[0]?.content?.parts?.map((p: any) => p.text ?? "").join("") ?? "").trim();
-}
-
-async function whisperTranscribe(audioB64: string, mimeType: string, hint: ScriptHint) {
-  const ext = mimeType.includes("ogg") ? "ogg" : mimeType.includes("mp4") ? "mp4" : "webm";
-  const form = new FormData();
-  form.append("file", new Blob([Buffer.from(audioB64, "base64")], { type: mimeType }), `voice.${ext}`);
-  form.append("model", process.env.OPENAI_TRANSCRIBE_MODEL ?? "whisper-1");
-  if (hint !== "ro") form.append("language", hint); // Roman Urdu: let Whisper decide, prompt nudges the script
-  if (hint === "ro") form.append("prompt", "Delivery kitne din mein hogi? COD available hai?");
-  const res = await fetch("https://api.openai.com/v1/audio/transcriptions", {
-    method: "POST",
-    headers: { authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
-    body: form,
-  });
-  if (!res.ok) throw new Error(`OpenAI ${res.status}: ${(await res.text().catch(() => "")).slice(0, 200)}`);
-  const j: any = await res.json();
-  return String(j?.text ?? "").trim();
 }
